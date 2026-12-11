@@ -8,7 +8,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 상위 폴더(`vibe-coding`)의 다른 연습 파일들과 달리, 이 폴더는 **uv로 관리하는 파이썬 프로젝트**예요. 패키지는 `pyproject.toml`에 적혀 있고, 정확한 버전은 `uv.lock`에 고정돼 있어요.
 
-- 파이썬 버전: 3.15 (`.python-version`)
+- 파이썬 버전: 3.13.17 (`.python-version`)
 - 사용하는 패키지: `pandas`(표 데이터 다루기), `openpyxl`(엑셀 파일 읽고 쓰기)
 - `data/`: 입력 데이터(판매 자료)를 넣는 폴더 (지금은 비어 있음)
 - `output/`: 만든 보고서를 저장하는 폴더 (지금은 비어 있음)
